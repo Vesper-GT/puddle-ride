@@ -1,0 +1,44 @@
+*{box-sizing:border-box;touch-action:none;-webkit-tap-highlight-color:transparent}body{margin:0;overflow:hidden;background:#88d4ff;color:#103c4c;font-family:"Microsoft YaHei UI","PingFang SC",sans-serif;font-weight:700;user-select:none}
+#ride,#ui{display:block;position:fixed;inset:0;width:100%;height:100%}
+#ride{cursor:grab}#ride:active{cursor:grabbing}
+#ui{pointer-events:none;transition:opacity .3s}
+.hide #ui,.hide #ui button{opacity:0;pointer-events:none}
+header,footer{display:flex;justify-content:space-between;align-items:center;position:absolute;left:max(3.1vw,env(safe-area-inset-left));right:max(3.1vw,env(safe-area-inset-right))}
+header{top:max(3.9vh,env(safe-area-inset-top),16px)}footer{bottom:max(6.5vh,env(safe-area-inset-bottom),30px);align-items:flex-end}
+.actions,#brand,.ride-buttons,#meter{display:flex;align-items:center;gap:10px}
+#brand{color:#123f52;gap:9px;transform:rotate(-4deg);filter:drop-shadow(0 3px 0 #257b9f3a)}
+#brand h1{margin:0;line-height:1.23;font-size:clamp(24px,2.3vw,44px);letter-spacing:.035em;font-weight:1000;paint-order:stroke fill;-webkit-text-stroke:.21em #fffdf4;transform:skew(-7deg);text-shadow:0 .07em #fffdf4}
+.club{font-family:Arial,sans-serif;font-weight:1000;letter-spacing:.15em;text-align:center;color:#fffce8;font-size:clamp(8px,.67vw,14px);background:#10718c;border-radius:20px;padding:3px 6px;line-height:1.1;transform:translateY(3px)}
+svg.patch{width:clamp(62px,5.6vw,100px);height:auto;transform:rotate(11deg)}
+button{pointer-events:auto;border:solid 1.5px #fffcf2;min-height:45px;display:flex;align-items:center;justify-content:center;gap:.5em;font:inherit;font-size:15px;color:inherit;background:#fffdf3f5;box-shadow:0 4px 0 #1b42502b,0 6px 20px #2d353e1c;border-radius:50px;padding:0 19px;transition:transform .12s,box-shadow .12s;cursor:pointer}
+.actions button{padding:0;width:46px;height:46px;min-height:0}
+button svg{width:23px;height:23px;stroke:currentColor;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+#sound[aria-pressed="true"]{background:#fcdf53;border-color:#fff9cb}
+@media(hover:hover){button:hover{transform:translateY(-3px) rotate(-2deg)}}
+button:active,button.down{transform:translateY(3px) scale(.96);box-shadow:0 1px 0 #1b42502b}
+button:focus-visible{outline:3px solid #0a8dbc;outline-offset:4px}
+#panel{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap}
+#meter{background:#0b4052eb;border-radius:42px;padding:0 18px;min-height:48px;color:#fffef1;gap:6px;box-shadow:0 4px 0 #34515c22;font-family:"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+#meter b{font-size:25px;font-style:italic;color:#ffdf4a;min-width:1.3em;text-align:right}
+#meter span{font-size:12px;opacity:.89;margin-top:7px}#meter i{height:19px;width:1px;background:#ffffff61;margin:0 5px}#meter strong{font-size:14px}
+#angle{height:48px}#angle svg{stroke-width:1.9}
+.ride-buttons button{min-height:52px;font-size:16px}
+kbd{font:700 .74em Arial,sans-serif;border:1px solid #193d5342;border-bottom-width:2px;line-height:1.42em;min-width:1.65em;border-radius:6px;opacity:.77;padding:0 4px}
+#bell{background:#ffda3b;border-color:#fff0a0;min-height:60px;font-size:19px;box-shadow:0 5px #d78321,0 8px 22px #391a1226;padding:0 22px;color:#452b25}
+#bell svg{width:27px;height:27px}#bell:active{box-shadow:0 1px #d78321}
+#boost{background:#136e7f;color:#fffdf5;border-color:#4296a0}
+#boost kbd{border-color:#fff7}#boost.down{background:#ff673a}
+#message,.tips{position:absolute;transform:translateX(-50%);left:50%;white-space:nowrap}
+#message{background:#092e3bd6;color:#fffbed;font-size:14px;padding:9px 19px;border-radius:60px;top:12vh;transition:opacity .25s;opacity:0}
+#message.show{opacity:1}
+.tips{bottom:1.95vh;font-size:12px;text-shadow:0 1px 2px #fff;letter-spacing:.055em;color:#633c2cb8}
+@media(max-width:1050px),(pointer:coarse){kbd,.tips{display:none}.actions,.ride-buttons{gap:7px}button{padding:0 14px}footer{bottom:max(4vh,env(safe-area-inset-bottom),16px)}}
+@media(max-width:840px){.ride-buttons button,#angle{font-size:14px;min-height:43px;padding:0 13px}#bell{min-height:49px;font-size:16px;padding:0 13px}#angle{height:43px}.actions button{width:39px;height:39px}button svg{width:20px;height:20px}#meter{min-height:43px;padding:0 12px}#meter b{font-size:21px}#brand{gap:4px}#brand h1{font-size:20px}.club{font-size:7px}svg.patch{width:49px}}
+@media(max-width:670px) and (orientation:portrait){
+ header{left:4vw;right:4vw;top:max(3.3vh,env(safe-area-inset-top))}footer{display:flex;flex-direction:column;align-items:center;gap:15px;bottom:max(4vh,env(safe-area-inset-bottom),23px)}
+ .ride-buttons{gap:2vw}#panel{gap:10px}
+ .ride-buttons button{padding:0 3vw;min-height:46px;gap:4px}#bell{padding:0 3.7vw;min-height:52px}
+ #message{top:15vh}#meter,#angle{min-height:37px;height:37px}#meter{padding:0 15px}#meter b{font-size:19px}
+}
+@media(max-height:550px){#panel{flex-direction:column-reverse;gap:8px}.ride-buttons{display:grid;grid-template-columns:auto auto;justify-items:end}#jump{grid-column:2}#meter,#angle,.ride-buttons button{min-height:35px;height:35px;font-size:13px}#bell{min-height:41px}#meter b{font-size:18px}header,footer{left:2vw;right:2vw}.tips{display:none}}
+@media(max-width:365px){svg.patch{display:none}.actions{gap:5px}.ride-buttons button{font-size:13px}#bell svg{width:20px}}

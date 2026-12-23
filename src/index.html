@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#6cc9fa"><title>奶蛙兜风记 · 海风与小黄鸭</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<canvas id="ride" aria-label="奶蛙和水手小鸭的海滨骑行，拖动画面环绕，滚轮变焦"></canvas>
+<div id="ui">
+ <header>
+  <div id="brand">
+   <svg viewBox="0 0 84 76" class="patch" aria-hidden="true">
+    <path d="M12 60Q6 48 16 34Q19 29 22 19Q25 6 42 6Q60 6 63 21Q65 30 70 38Q79 56 68 64Q44 76 12 60Z" fill="#ffd329" stroke="#fff" stroke-width="7"/>
+    <ellipse cx="43" cy="55" rx="19" ry="9" fill="#ffefc7"/>
+    <g fill="#86c153" stroke="#6aa445" stroke-width="2"><circle cx="29" cy="24" r="6.8"/><circle cx="56" cy="24" r="6.8"/></g>
+    <g fill="#162523"><circle cx="29" cy="24" r="4.5"/><circle cx="56" cy="24" r="4.5"/></g>
+    <path d="M34 36Q42 38 51 36" stroke-width="2.6" fill="none" stroke="#6d3f15" stroke-linecap="round"/>
+   </svg>
+   <div><h1>奶蛙兜风记</h1><div class="club">MILK FROG &nbsp;/&nbsp; COAST CLUB</div></div>
+  </div>
+  <div class="actions">
+   <button id="sound" aria-label="开启声音" title="声音 M"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path id="voice" d="m17 10 4 4m0-4-4 4"/></svg></button>
+   <button id="pause" aria-label="暂停" title="暂停或继续 P"><svg viewBox="0 0 24 24"><path id="stop" d="M8 6v12M16 6v12" stroke-width="4"/></svg></button>
+   <button id="save" aria-label="保存照片" title="保存无界面照片"><svg viewBox="0 0 24 24"><path d="M3 9q0-2 2-2h3l1.5-2.5h5L16 7h3q2 0 2 2v9q0 2-2 2H5q-2 0-2-2Z"/><circle cx="12" cy="13" r="3.8"/></svg></button>
+  </div>
+ </header>
+ <div id="message" aria-live="polite"></div>
+ <footer>
+  <div id="panel">
+   <div id="meter"><b id="speed">12</b><span>km/h</span><i></i><strong id="meters">0 m</strong></div>
+   <button id="angle" title="切换镜头 C"><svg viewBox="0 0 24 24"><path d="M4 7a4 4 0 0 1 4-3h8a4 4 0 0 1 4 3m0 10a4 4 0 0 1-4 3H8a4 4 0 0 1-4-3M2 12c0 2 4.5 3 10 3s10-1 10-3M17 9l4 3 2-4"/><circle cx="12" cy="9" r="2"/></svg><span id="angleName">海岸跟拍</span><kbd>C</kbd></button>
+  </div>
+  <div class="ride-buttons">
+   <button id="jump" title="飞跃 J"><svg viewBox="0 0 24 24"><path d="M4 18h16M4 13q5-14 13-4l3 5m-7-1 7 1 1-7"/></svg>跳一下<kbd>J</kbd></button>
+   <button id="boost" title="按住加速 W"><svg viewBox="0 0 24 24"><path d="m5 7 5 5-5 5m9-10 5 5-5 5" stroke-width="3.6"/></svg>按住加速<kbd>W</kbd></button>
+   <button id="bell" title="按铃 空格"><svg viewBox="0 0 24 24"><path d="M5 16c0-5 1-10 7-10s7 5 7 10M3 16h18M10 20h4M12 6V3m-8 2L2 8m18-3 2 3"/></svg>叮铃<kbd>空格</kbd></button>
+  </div>
+ </footer>
+ <div class="tips">拖动环绕 · 滚轮变焦 · A D 转向 · S 减速 · H 隐藏界面</div>
+</div>
+<noscript>请在已启用 JavaScript 的浏览器里打开。</noscript>
+<!--CODE-->
+</body>
+</html>
